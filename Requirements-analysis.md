@@ -16,6 +16,6 @@ The requirements to be met are:
 4. The application saves the customer's payment method.
 5. The application gets a list of what was charged to customers for a range of days, weeks or months.
 6. A6. Also it should be able to introducce  foods and prices (all foods necesary for to do dishes offered in restaurant's menu).
-7. It should also be able to add  foods and prices (all the foods needed to make the dishes offered on the restaurant's menu).
+7. It should also be able to add  ingredients and prices (all the ingredients needed to make the dishes offered on the restaurant's menu).
 
 
