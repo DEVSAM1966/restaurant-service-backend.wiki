@@ -15,25 +15,31 @@ The requirements to be met are:
 3. We can create, read, update and delete menus and prices in the application.
 4. The application saves the customer's payment method.
 5. The application gets a list of what was charged to customers for a range of days, weeks or months.
-6. A6. Also it should be able to introducce  foods and prices (all foods necesary for to do dishes offered in restaurant's menu).
+6. We couldd be able to introducce  foods and prices (all foods necesary for to do dishes offered in restaurant's menu).
 7. It should also be able to add  ingredients and prices (all the ingredients needed to make the dishes offered on the restaurant's menu).
 8. The application must be able to print the ticket and lists. 
 9. Equip the application with access security using JWT tokens.
-10. It is also necessary to implement user interficas to be able to interact with the application.
+10. It is also necessary to implement user interfaces to be able to interact with the application (Frontend).
 
-
+The frontend (this is the part that users see) will be built with:
+- Angular version 25.X.X or higher.
+- JWT tokens for application access.
 
 ## Backend
 
 This part is the business logic and it will be a hosted privately together with the database. The backend will be built with:
 
 - Hexagonal architecture.
-- Java version  21 or 25.
-- Spring Boot version 4.x.x
+- Java version 25.
+- Spring Boot version 4.x.x (requires Java 17 as a minimum; we will use Java 25).
 
-The llibreries has the application:
+The application uses the following llibraries:
 
-- JPA
+- MapStruct 1.6.3
+- Lombok 1.18.40 or higher.
+- lombok-mapstruct-binding 0.2.0
+- Maven Compiler Plugin 3.12.1
 
+Java 25 is necessary in this specific stack because using Java 21 with Spring Boot 4, MapStruct 1.6.3 causes runtime failures. The Lombok version is also important and must be compatible with Java 25.
 
-##
+## Database
