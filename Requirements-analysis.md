@@ -17,5 +17,23 @@ The requirements to be met are:
 5. The application gets a list of what was charged to customers for a range of days, weeks or months.
 6. A6. Also it should be able to introducce  foods and prices (all foods necesary for to do dishes offered in restaurant's menu).
 7. It should also be able to add  ingredients and prices (all the ingredients needed to make the dishes offered on the restaurant's menu).
+8. The application must be able to print the ticket and lists. 
+9. Equip the application with access security using JWT tokens.
+10. It is also necessary to implement user interficas to be able to interact with the application.
 
 
+
+## Backend
+
+This part is the business logic and it will be a hosted privately together with the database. The backend will be built with:
+
+- Hexagonal architecture.
+- Java version  21 or 25.
+- Spring Boot version 4.x.x
+
+The llibreries has the application:
+
+- JPA
+
+
+##
