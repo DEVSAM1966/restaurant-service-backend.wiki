@@ -44,8 +44,8 @@ Java 25 is necessary in this specific stack because using Java 21 with Spring Bo
 
 ## Database
 
-We will use a relation database.  We can to choose between MySQL, PostgreSQL or Oracle Database.
+We will use a relational database.  We can choose between MySQL, PostgreSQL or Oracle Database.
 
-The database will be saved into Docker's contair both in the development stage and in production and it allows us one minimum installation.
+The database will be stored in a Docker's container, both in the development stage and in production and it allows a minimal installation.
 
 We're attaching a Chen diagram of the database:
