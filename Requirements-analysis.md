@@ -15,11 +15,10 @@ The requirements to be met are:
 3. We can create, read, update and delete menus and prices in the application.
 4. The application saves the customer's payment method.
 5. The application gets a list of what was charged to customers for a range of days, weeks or months.
-6. We couldd be able to introducce  foods and prices (all foods necesary for to do dishes offered in restaurant's menu).
-7. It should also be able to add  ingredients and prices (all the ingredients needed to make the dishes offered on the restaurant's menu).
-8. The application must be able to print the ticket and lists. 
-9. Equip the application with access security using JWT tokens.
-10. It is also necessary to implement user interfaces to be able to interact with the application (Frontend).
+6. It should also be able to add  ingredients and prices (all the ingredients needed to make the dishes offered on the restaurant's menu).
+7. The application must be able to print the ticket and lists. 
+8. Equip the application with access security using JWT tokens.
+9. It is also necessary to implement user interfaces to be able to interact with the application (Frontend).
 
 The frontend (this is the part that users see) will be built with:
 - Angular version 25.X.X or higher.
@@ -42,4 +41,11 @@ The application uses the following llibraries:
 
 Java 25 is necessary in this specific stack because using Java 21 with Spring Boot 4, MapStruct 1.6.3 causes runtime failures. The Lombok version is also important and must be compatible with Java 25.
 
+
 ## Database
+
+We will use a relation database.  We can to choose between MySQL, PostgreSQL or Oracle Database.
+
+The database will be saved into Docker's contair both in the development stage and in production and it allows us one minimum installation.
+
+We're attaching a Chen diagram of the database:
